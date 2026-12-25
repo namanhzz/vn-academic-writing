@@ -55,10 +55,17 @@ Skill này khóa trọn vẹn **tư duy tổ chức văn bản, cấu trúc lậ
 4. **Nhịp đoạn co–giãn (`CV 0,76–0,92`) & Phối 5 mô hình đoạn.** Không viết mọi đoạn đồng phục 4 câu; đan xen đoạn phân tích sâu với đoạn bản lề/chốt 1–2 câu và vận dụng linh hoạt Diễn dịch, Tổng–Phân–Hợp, Song hành, Móc xích, Quy nạp.
 5. **Tổng hợp đa nguồn theo 4 trục, không "điểm danh" từng bài.** Gom cụm theo trường phái, lý thuyết/thực nghiệm, không gian hoặc lịch đại. Chọn đúng phổ động từ dẫn nguồn (`cho thấy`, `chỉ ra`, `cho rằng`, `khẳng định`, `hàm ý`); **cấm `"gợi ý rằng"`** (`0,00–0,09/10k`) và **`"lấp đầy khoảng trống"`** (`0,00–0,04/10k`).
 6. **Khóa đúng Ngôi tự xưng & Căn tính `nước ta`.** Hành chính cấm `chúng tôi` (lặp tên cơ quan); bài báo Kinh tế cấm `người viết`; Luận án Tiến sĩ phân đôi tuyệt đối: Kinh tế/Luật → `tác giả / luận án / NCS` (0% `chúng tôi`), KHXH/Giáo dục → `chúng tôi` (0% `NCS`), cấm `tôi` đơn lẻ. Chủ động luân phiên **`nước ta`** (gấp 86×–154× văn dịch) khi viết từ vị thế học giả Việt.
-7. **Tiết tấu câu biến thiên (`CV ≥ 0,61`) & Cú chốt ngắn sau câu dài.** Phân tầng câu đa vế sáng sủa bằng dấu **`,`** (~170–220/100 câu), **`;`** (~10–18) và **`:`** (~10–22), rồi hạ nhát chốt ngắn `≤ 18 tiếng` (`10–25%` sau câu dài `≥ 40 tiếng`). **CẤM dấu gạch ngang dài `—` (`em-dash` = 0,0 / 100 câu)**, bullet đồ họa `• ✓ →`, và in đậm `**Nhãn:**` kiểu slide.
+7. **Tiết tấu câu biến thiên (`CV ≥ 0,61`) & Cú chốt ngắn sau câu dài.** Phân tầng câu đa vế sáng sủa (ngữ liệu gốc dùng dấu `,`, `;`, `:`, nhưng **tuân thủ tuyệt đối Mục 5 bên dưới về hạn chế `:` và `;`**), rồi hạ nhát chốt ngắn `≤ 18 tiếng` (`10–25%` sau câu dài `≥ 40 tiếng`). **CẤM dấu gạch ngang dài `—` (`em-dash` = 0,0 / 100 câu)**, bullet đồ họa `• ✓ →`, và in đậm `**Nhãn:**` kiểu slide.
 8. **Chống 4 bệnh cú pháp văn dịch (`TR`).** Xóa `sẽ cần phải` → `cần`; triệt tiêu danh hóa chồng tầng (`0,01–0,05/10k`); đổi bị động `được/bị... bởi...` sang chủ động hoặc `do + Tác thể + V`; hạ rào đón `có thể` trần (`< 18–22/10k`) bằng `có thể nói`, `có thể thấy`, `phần nào`, `có lẽ`, `e rằng`.
 9. **Chặn tuyệt đối cụm sáo AI đường cơ sở bằng không.** Không dùng `đóng vai trò then chốt`, `điều quan trọng cần lưu ý`, `điều này gợi ý rằng`, `khai phá tiềm năng`, `mở ra hướng đi mới`, `toàn diện, bền vững và hiệu quả`; giữ cặp đôi bản ngữ (`lý luận và thực tiễn`, `hiệu lực, hiệu quả`, `nói chung… nói riêng`, `tháo gỡ`) và lặp nguyên thuật ngữ.
 10. **Chuẩn số, ngày, trích dẫn & đề mục kiểu Việt.** Dấu chấm hàng nghìn, dấu phẩy thập phân (`1.212.180 tỷ đồng`, `6,7%`, viết liền `%`), ngày `05/3/2020` hoặc `ngày 05 tháng 3 năm 2020`, `điểm a khoản 2 Điều 3`, đề mục chỉ hoa chữ đầu hoặc IN HOA TOÀN BỘ.
+
+---
+
+## 5. Tùy biến Cá nhân (Ưu tiên Cao nhất khi Viết — Ghi đè Quy ước Mặc định)
+
+- **Tuyệt đối không dùng dấu hai chấm (`:`) và dấu chấm phẩy (`;`) trong văn xuôi.** Thay vì dùng `:` để giải thích hay `;` để ghép hai vế dài, hãy **tách hẳn thành hai câu dứt khoát bằng dấu chấm (`.`)** hoặc **nối mạch mượt bằng dấu phẩy (`,`) và liên từ/kết cấu thuần Việt** (*tức là*, *bởi lẽ*, *khi*, *trong khi*, *mà*, *nên*).
+- *Ngoại lệ duy nhất:* Thể thức bắt buộc theo Nghị định 30/2020/NĐ-CP của văn bản hành chính (`Số:`, `Kính gửi:`, `Nơi nhận:`, dòng căn cứ kết bằng `;`) hoặc khi người dùng yêu cầu giữ nguyên trích dẫn/biểu mẫu có sẵn.
 
 ---
 
