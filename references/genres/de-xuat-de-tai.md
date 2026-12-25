@@ -3,6 +3,8 @@
 > Corpus: 39 tài liệu 2010–2022. Gồm 13 biểu mẫu và hướng dẫn chính thức (TT 08/2017/TT-BKHCN các biểu B1-2b, B1-2a, B2-3b; TT 11/2016/TT-BGDĐT; mẫu Bộ Nội vụ 2020; NAFOSTED 2010; Sở KH&CN Đắk Lắk), 17 thuyết minh đã điền hoặc phần Mở đầu của luận án, đề tài, và 13 báo cáo tổng hợp, báo cáo tư vấn, nghiên cứu chính sách (BHXH Việt Nam, Viện Chiến lược phát triển, CIEM/Aus4Reform, PwC, World Bank–Bộ KH&ĐT). Danh sách nguồn, bảng tần suất và hơn 100 câu trích: `references/corpus/de-xuat-de-tai-corpus.md`.
 >
 > Giới hạn: đề xuất kỹ thuật tư vấn bằng tiếng Việt trước 2023 gần như không được công bố công khai. Phần đề xuất tư vấn (mục 9) dựa trên báo cáo tư vấn thật, cấu trúc hồ sơ mời thầu dịch vụ tư vấn và khung thuyết minh của Bộ KH&CN; chỗ nào là suy luận đều ghi rõ.
+>
+> **Sổ tay nền v2 bắt buộc đọc kèm (để viết Tổng quan, Khoảng trống, Đoạn văn & Liên kết chuẩn học giả Việt):** `craft/01-kien-truc-va-lap-luan.md` (cầu chứng minh), `craft/02-kien-truc-doan-van.md` (5 mô hình đoạn), `craft/03-lien-ket-va-de-thuyet.md` (liên kết ngầm 82–90%, Khung đề), `craft/04-dan-chung-va-du-lieu.md` (tổng hợp 4 trục, phê bình mềm "Ghi nhận – Nhưng", chặn `"lấp đầy khoảng trống"` & `"gợi ý rằng"`), và `anti-ai-patterns.md` (soát 4 cấp). Nếu viết **toàn văn luận án tiến sĩ / luận văn cao học** (không chỉ đề cương), chuyển sang `references/genres/luan-an-tien-si.md`.
 
 ## 1. Khi nào dùng
 

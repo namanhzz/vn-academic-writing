@@ -1,6 +1,8 @@
 # Văn bản hành chính – chính sách: tờ trình, báo cáo, đề án, thẩm tra, công văn
 
 > Corpus: 68 văn bản ban hành 2010–2022, đọc toàn văn. Gồm 22 tờ trình, 19 báo cáo (có báo cáo đánh giá tác động chính sách và bản giải trình), 10 báo cáo thẩm tra của các Ủy ban Quốc hội, 8 đề án hoặc quyết định phê duyệt đề án, 9 công văn, thông báo, nghị quyết, quyết định. Nguồn chủ yếu: quochoi.vn, vanban.chinhphu.vn, luatvietnam.vn, cổng thông tin các tỉnh. Danh sách nguồn, bảng tần suất và 175 câu trích nguyên văn: `references/corpus/van-ban-hanh-chinh-corpus.md`.
+>
+> **Sổ tay nền v2 đọc kèm:** `craft/02-kien-truc-doan-van.md` (tổ chức đoạn), `craft/03-lien-ket-va-de-thuyet.md` (Khung đề, danh từ vỏ hồi chỉ, tránh lặp `Bên cạnh đó/Ngoài ra` đầu mọi đoạn), `craft/05-sieu-dien-ngon-cu-phap-nhip-dieu.md` (phân tầng dấu `,` `;` `:`, cấm danh hóa chồng tầng & `em-dash —`), và `anti-ai-patterns.md` (soát 4 cấp; lưu ý văn bản hành chính dùng `KIẾN NGHỊ` chứ không `Khuyến nghị`, và cấm tuyệt đối `chúng tôi`).
 
 ## 1. Khi nào dùng
 

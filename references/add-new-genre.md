@@ -1,47 +1,38 @@
-# Quy trình bổ sung một loại văn bản mới
+# Quy trình Bổ sung một Thể loại Văn bản Mới (Chuẩn 8 Tầng Tiền-2023)
 
-Dùng khi người dùng muốn skill "học" thêm một loại văn bản chưa có trong `references/genres/` (ví dụ: luận án tiến sĩ, bài bình luận chính sách trên báo, báo cáo thẩm tra, bài phát biểu, kỷ yếu, tóm tắt chính sách – policy brief, báo cáo thường niên doanh nghiệp...).
+Dùng khi người dùng muốn skill "học" thêm một thể loại văn bản tiếng Việt chưa có trong `references/genres/` (ví dụ: báo cáo phân tích tài chính/chứng khoán, tóm tắt chính sách – policy brief, bài phát biểu/diễn văn, bản án/luận cứ tranh tụng, báo cáo thường niên doanh nghiệp…).
 
-Nguyên tắc cốt lõi: **chỉ học ngôn ngữ, không học nội dung**. Mọi quy tắc phải rút ra từ văn bản thật do người viết, không phải từ trực giác.
+**Ba nguyên tắc bất di bất dịch:**
+1. **Không bịa đặt (Zero Fabrication):** Mọi quy tắc đều phải rút ra từ phân tích định lượng + đọc sâu văn bản thật, kèm trích dẫn nguyên văn có mã ID nguồn.
+2. **Mốc thời gian cứng Tiền-2023 (`year <= 2022`):** Xác minh năm công bố ở cả metadata LẪN nội văn PDF/HTML. Loại bỏ tuyệt đối bài năm 2023 trở đi và bài không rõ năm.
+3. **Chuẩn "Bài hay" (Exemplary Quality):** Chỉ lấy văn bản nguyên tác tiếng Việt từ nguồn/học giả/tạp chí uy tín; loại bài dịch, bài sinh viên, bài OCR hỏng dấu.
 
-## Bước 1 — Xác định phạm vi
+---
 
-Ghi rõ trước khi research:
-- Tên loại văn bản và tên file sẽ tạo: `references/genres/<slug>.md` (slug không dấu, gạch nối, ví dụ `luan-an-tien-si`).
-- Lĩnh vực trọng tâm (kinh tế, quản lý, chính sách...).
-- Các tiểu loại cần phủ (ví dụ: luận án → chương tổng quan, chương phương pháp, phần kết luận).
+## Bước 1 — Xác định Phạm vi & Tiểu thanh ghi
 
-## Bước 2 — Thu thập corpus
+Ghi rõ trước khi thu thập:
+- Tên thể loại và slug file: `references/genres/<slug>.md` (không dấu, gạch nối).
+- Các tiểu thanh ghi cần phân tách (ví dụ: phân tích vĩ mô vs. phân tích cổ phiếu).
+- Danh sách nguồn chính thống uy tín có lưu trữ bài công bố `≤ 2022`.
 
-Yêu cầu tối thiểu:
-- **30–40 văn bản riêng biệt**, đọc toàn văn hoặc gần toàn văn (ít nhất phần mở, thân, kết).
-- **Chỉ lấy văn bản công bố trước năm 2023** (trước khi văn bản do AI sinh ra phổ biến). Kiểm tra năm công bố cho từng văn bản; loại bỏ nếu không xác định được năm.
-- Đa dạng nguồn: nhiều cơ quan/tác giả/tạp chí khác nhau, không quá 4 văn bản từ cùng một tác giả hoặc cơ quan.
-- Ưu tiên nguồn chính thống: trang tạp chí, cổng thông tin cơ quan nhà nước, thuvienphapluat.vn, thư viện số của trường, nhà xuất bản.
+## Bước 2 — Thu thập & Kiểm định Corpus Tiền-2023
 
-Nếu chạy bằng agent, có thể giao nguyên prompt sau (thay phần trong ngoặc nhọn):
+- **Quy mô khuyến nghị:** **100–150 văn bản tinh tuyển** (tối thiểu 40 văn bản nếu nguồn công khai cực hiếm), đa dạng tác giả/tổ chức.
+- Lưu toàn văn bản sạch + `manifest.jsonl` (mỗi dòng có `id`, `year <= 2022`, `author`, `venue`, `title`, `url`, `text_file`) và `rejected.jsonl` (ghi lý do loại các bài 2023+, bài dịch, OCR lỗi) trong thư mục tạm ngoài repo.
+- Đo đạc định lượng đủ **8 tầng** (cấu trúc vĩ mô, lập luận/Toulmin, độ dài & mô hình đoạn, Đề–Thuyết/Khung đề/liên kết ngầm, trích dẫn/động từ dẫn nguồn/dệt dữ liệu, siêu diễn ngôn/ngôi xưng/rào đón, độ dài câu `CV`/dấu câu/danh hóa, kết hợp từ & đường cơ sở sáo ngữ AI tiền-2023).
+- Xuất báo cáo corpus đầy đủ (có bảng danh mục nguồn kiểm kê & tối thiểu 60 trích dẫn nguyên văn gắn `[PREFIX-NNN]`) vào `references/corpus/<slug>-corpus.md`.
+- **Bắt buộc chạy kiểm định máy:** kiểm tra `year <= 2022` trên 100% manifest và đối khớp **100% trích dẫn nguyên văn** với file toàn văn đã tải.
 
-```
-You are a corpus linguist building a style guide for Vietnamese writing.
-Domain: {mô tả loại văn bản}.
-HARD REQUIREMENT: read in FULL at least 35 distinct documents published BEFORE 2023.
-Use WebSearch + WebFetch. Sources: {danh sách nguồn gợi ý}. Discard 2023+.
-Save partial progress early. Analyze LANGUAGE ONLY:
- 1. Macro structure and exact headings  2. Opening formulas  3. Authorial voice
- 4. Signature phrases/connectors with frequency tiers  5. Citation/number/date conventions
- 6. Sentence & paragraph length  7. Closing formulas  8. What looks un-natural/AI-like here.
-Output: (A) source list, (B) analysis, (C) 60+ verbatim excerpts grouped by function.
-Write to references/corpus/{slug}-corpus.md
-```
+## Bước 3 — Đúc kết thành File Thể loại (120–180 dòng)
 
-## Bước 3 — Đúc kết thành file genre
+Tạo `references/genres/<slug>.md` theo đúng khung 8 tầng trong `references/genre-template.md`, tham chiếu tới `references/craft/01–05` cho lý thuyết dùng chung để tránh lặp lại, chỉ giữ lại chỉ số thực nghiệm, nước đi đặc thù, kết hợp từ và ví dụ nguyên văn đã kiểm định của thể loại mới.
 
-Tạo `references/genres/<slug>.md` theo đúng khung trong `references/genre-template.md`. Mỗi quy tắc nên kèm ít nhất một ví dụ nguyên văn từ corpus. Danh sách nguồn đầy đủ lưu ở `references/corpus/<slug>-corpus.md`.
+## Bước 4 — Đăng ký vào `SKILL.md` & `cross-stream-matrix.md`
 
-## Bước 4 — Đăng ký vào SKILL.md
+- Thêm một dòng vào bảng định tuyến **8+ Thể loại** trong `SKILL.md` (tên, file, dấu hiệu nhận biết, sổ tay `craft/` đọc kèm).
+- Cập nhật bảng đối chiếu định lượng tại `references/corpus/cross-stream-matrix.md` và `README.md`.
 
-Thêm một dòng vào bảng "Các loại văn bản" trong `SKILL.md` (tên, file, dấu hiệu nhận biết yêu cầu). Nếu loại mới gần với một loại đã có (ví dụ "báo cáo thẩm tra" gần "tờ trình"), ghi chú điểm khác biệt ở cả hai file.
+## Bước 5 — Kiểm thử Thực chiến
 
-## Bước 5 — Kiểm tra
-
-Viết thử một đoạn 300–400 chữ theo genre mới, sau đó soát theo `references/anti-ai-patterns.md` và phần "Dấu hiệu thiếu tự nhiên" của file genre. Nếu đoạn thử vẫn "nghe như dịch", bổ sung quy tắc còn thiếu.
+Viết thử một đoạn 400–600 chữ (hoặc sửa lại một bản nháp AI) theo thể loại mới, rồi tự kiểm toán theo **4 cấp độ** của `references/anti-ai-patterns.md` (Mở–Kết → Lập luận/Đoạn/Liên kết ngầm → Cú pháp/Dấu câu/`CV` câu → Từ vựng/Số liệu). Nếu vẫn còn cảm giác "văn dịch / văn AI", quay lại corpus đào sâu thêm cơ chế cú pháp và chuyển đoạn bị thiếu.
